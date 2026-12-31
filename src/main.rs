@@ -1,3 +1,4 @@
+mod compute;
 mod config;
 mod db;
 mod error;
