@@ -20,6 +20,7 @@ pub fn build_app(state: AppState) -> Router {
     Router::new()
         .route("/health", get(|| async { "AeroMind API is running" }))
         .merge(routes::passenger_routes::passenger_routes())
+        .merge(routes::flight_routes::flight_routes())
         .layer(TraceLayer::new_for_http())
         .with_state(state)
 }
